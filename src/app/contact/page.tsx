@@ -37,7 +37,7 @@ export default function ContactPage() {
           tag="Get in touch"
           title="Let's build something amazing"
           description="We're here to help you turn your digital vision into reality. Reach out today!"
-          imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Ca8jhPNunWlpMXcKOcjb3eD3xc/uploaded-1777205706031-qjr1lakf.png"
+          imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Ca8jhPNunWlpMXcKOcjb3eD3xc/uploaded-1777205706031-qjr1lakf.png?_wi=1"
           mediaPosition="right"
           background={{ variant: "plain" }}
           useInvertedBackground={false}
