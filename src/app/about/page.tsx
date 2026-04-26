@@ -36,7 +36,7 @@ export default function LandingPage() {
       logoClassName="scale-[2.5]"
       brandName="Digital Creation"
       button={{
-        text: "WhatsApp",        href: "https://wa.me/yournumber"}}
+        text: "WhatsApp",        href: "https://wa.me/yournumber",        className: "bg-[#25D366] hover:bg-[#128C7E] text-white"}}
     />
   </div>
 
