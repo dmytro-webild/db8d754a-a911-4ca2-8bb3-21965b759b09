@@ -45,6 +45,7 @@ export default function ServicesPage() {
           useInvertedBackground={false}
         />
         <FooterBase 
+          className="bg-[#04225D]"
           columns={[{ title: "Links", items: [{ label: "Home", href: "/" }, { label: "Contact", href: "/contact" }] }]} 
           logoText="Digital Creation" 
         />
