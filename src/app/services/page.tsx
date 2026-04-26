@@ -42,7 +42,7 @@ export default function ServicesPage() {
             title="Our Services"
             description="Comprehensive digital solutions tailored to your growth."
             background={{ variant: "animated-grid" }}
-            imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Ca8jhPNunWlpMXcKOcjb3eD3xc/uploaded-1777205706031-qjr1lakf.png"
+            imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Ca8jhPNunWlpMXcKOcjb3eD3xc/uploaded-1777205706031-qjr1lakf.png?_wi=2"
           />
         </div>
 
