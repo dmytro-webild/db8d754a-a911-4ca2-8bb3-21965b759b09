@@ -28,6 +28,7 @@ export default function ContactPage() {
             { name: "Contact", id: "/contact" },
           ]}
           logoSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Ca8jhPNunWlpMXcKOcjb3eD3xc/uploaded-1777200990405-fpi8ibhu.png"
+          logoClassName="scale-[2.5]"
           brandName="Digital Creation"
           button={{ text: "WhatsApp", href: "https://wa.me/yournumber" }}
         />
