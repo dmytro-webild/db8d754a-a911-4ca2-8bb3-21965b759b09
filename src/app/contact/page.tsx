@@ -8,7 +8,18 @@ import FooterBase from '@/components/sections/footer/FooterBase';
 
 export default function ContactPage() {
   return (
-    <ThemeProvider>
+    <ThemeProvider 
+      defaultButtonVariant="text-stagger" 
+      defaultTextAnimation="entrance-slide" 
+      borderRadius="rounded" 
+      contentWidth="medium" 
+      sizing="medium" 
+      background="circleGradient" 
+      cardStyle="glass-elevated" 
+      primaryButtonStyle="gradient" 
+      secondaryButtonStyle="glass" 
+      headingFontWeight="normal"
+    >
       <ReactLenis root>
         <NavbarStyleFullscreen
           navItems={[
@@ -25,6 +36,7 @@ export default function ContactPage() {
           title="Let's build something great"
           description="Have a project in mind? Reach out and let's get started."
           background={{ variant: "plain" }}
+          useInvertedBackground={false}
         />
         <FooterBase 
           columns={[{ title: "Links", items: [{ label: "Home", href: "/" }, { label: "Services", href: "/services" }] }]} 
