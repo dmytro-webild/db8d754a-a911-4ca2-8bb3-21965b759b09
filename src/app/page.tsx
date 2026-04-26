@@ -98,6 +98,7 @@ export default function LandingPage() {
 
         <div id="footer" data-section="footer">
           <FooterBase
+            className="bg-[#04225D]"
             columns={[{ title: "Links", items: [{ label: "Services", href: "/services" }, { label: "Contact", href: "/contact" }] }]}
             logoSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Ca8jhPNunWlpMXcKOcjb3eD3xc/uploaded-1777202327410-pp97c78b.png"
             logoText="Digital Creation"
